@@ -35,9 +35,8 @@ collective.privacy.
 ## Development
 
 Requires [uv](https://docs.astral.sh/uv/). This installs Plone 6.2.3 in `.venv`
-(use `PLONE_VERSION=6.1.6 make install` for another version), checks out the
-`plone62` branch of collective.privacy in `sources/` (see `mx.ini`) and installs
-the prek git hook:
+(use `PLONE_VERSION=6.1.6 make install` for another version) and installs the
+prek git hook:
 
 ```shell
 make install
